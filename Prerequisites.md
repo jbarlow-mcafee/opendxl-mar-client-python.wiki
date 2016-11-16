@@ -1,4 +1,4 @@
-To use the OpenDXL Python Client the following prerequisites must be satisfied:
+To use the McAfee Active Response (MAR) Python Client Library the following prerequisites must be satisfied:
 
 * OpenDXL Python Client library installed
  * [https://github.com/opendxl/opendxl-client-python](https://github.com/opendxl/opendxl-client-python)
