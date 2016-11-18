@@ -10,5 +10,5 @@
 **Examples**
 
 * Basic
-  * [[Basic Events Example]]
+  * [[Basic Search Example]]
  
