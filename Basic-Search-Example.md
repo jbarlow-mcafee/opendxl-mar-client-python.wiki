@@ -1,4 +1,4 @@
-This sample executes a `McAfee Active Response` search for the IP addresses of hosts that have an Active Response client
+This sample executes a _McAfee Active Response_ search for the IP addresses of hosts that have an Active Response client
 installed.
 
 This is the same sample that is available in the OpenDXL Python SDK
