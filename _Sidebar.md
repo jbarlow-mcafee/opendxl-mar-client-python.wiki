@@ -11,4 +11,5 @@
 
 * Basic
   * [[Basic Search Example]]
+  * [[Basic Paging Example]]
  
