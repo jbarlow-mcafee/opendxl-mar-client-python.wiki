@@ -9,7 +9,7 @@
 
 >**A:** Help me.
 
-**Q:** <a name="waittimeoutexception">I receive a timeout, ``"dxlclient.exceptions.WaitTimeoutException: Timeout waiting for response to message"``, when attempting to use the client/samples</a>
+**Q:** <a name="waittimeoutexception">I receive a timeout, "`dxlclient.exceptions.WaitTimeoutException: Timeout waiting for response to message`", when attempting to use the client/samples</a>
 
 >**A:** This exception typically occurs due to the Python client not having permission to perform MAR searches. 
 >
