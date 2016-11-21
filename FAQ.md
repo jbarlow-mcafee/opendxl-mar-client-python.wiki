@@ -8,4 +8,4 @@
 
 **A:** This exception typically occurs due to the Python client not having permission to perform MAR queries. Please refer to the follow page for a detailed description of authorizing the client to perform MAR searches:
 
-    [https://opendxl.github.io/opendxl-client-python/pydoc/marsendauth.html](https://opendxl.github.io/opendxl-client-python/pydoc/marsendauth.html) 
+>[https://opendxl.github.io/opendxl-client-python/pydoc/marsendauth.html](https://opendxl.github.io/opendxl-client-python/pydoc/marsendauth.html) 
