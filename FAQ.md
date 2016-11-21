@@ -1,6 +1,7 @@
 # General FAQ
 
 * [I receive a timeout, ``"dxlclient.exceptions.WaitTimeoutException: Timeout waiting for response to message"``, when attempting to use the client/samples](#waittimeoutexception)
+* [I am having trouble running the samples, what can I do to debug?](#debugsamples)
 
 # General
 
