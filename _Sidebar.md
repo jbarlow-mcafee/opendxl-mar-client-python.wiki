@@ -6,7 +6,7 @@
 * [[Prerequisites]]
 * [Latest Release](https://github.com/opendxl/opendxl-mar-client-python/releases/latest)
 * [SDK Documentation](https://opendxl.github.io/opendxl-mar-client-python/pydoc)
-* [[Frequently Asked Questions (FAQ)]]
+* [[FAQ]]
 
 **SDK Modules**
   
