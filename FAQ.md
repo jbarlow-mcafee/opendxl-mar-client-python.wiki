@@ -15,6 +15,13 @@
 >     # Configure local logger
 >     logging.getLogger().setLevel(logging.ERROR)
 >     ```
+>     
+>     Change to:
+>
+>     ```python
+>     # Configure local logger
+>     logging.getLogger().setLevel(logging.DEBUG)
+>     ```
 
 **Q:** <a name="waittimeoutexception">I receive a timeout, "`dxlclient.exceptions.WaitTimeoutException: Timeout waiting for response to message`", when attempting to use the client/samples</a>
 
