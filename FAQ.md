@@ -9,7 +9,7 @@
 
 >**A:** The following steps are generally useful for debugging the client/samples:
 >  * Ensure the [prerequisites for the MAR DXL Python client library](https://github.com/opendxl/opendxl-mar-client-python/wiki/Prerequisites) have been met.
->  * Enable `Debug` logging in the samples as shown below:
+>  * Switch from `ERROR` to `DEBUG` logging in the samples as shown below:
 >
 >     ```python
 >     # Configure local logger
