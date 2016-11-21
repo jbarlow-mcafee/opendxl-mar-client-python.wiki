@@ -8,7 +8,7 @@
 **Q:** <a name="debugsamples">I am having trouble running the samples, what can I do to debug them?</a>
 
 >**A:** The following steps are generally useful for debugging the client/samples:
->  * Ensure the [prerequisites for the MAR DXL Python client](https://github.com/opendxl/opendxl-mar-client-python/wiki/Prerequisites) have been met.
+>  * Ensure the [prerequisites for the MAR DXL Python client library](https://github.com/opendxl/opendxl-mar-client-python/wiki/Prerequisites) have been met.
 
 **Q:** <a name="waittimeoutexception">I receive a timeout, "`dxlclient.exceptions.WaitTimeoutException: Timeout waiting for response to message`", when attempting to use the client/samples</a>
 
