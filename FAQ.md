@@ -1,9 +1,13 @@
 # General FAQ
 
+* [I am having trouble running the samples, what can I do to debug them?](#debugsamples)
 * [I receive a timeout, ``"dxlclient.exceptions.WaitTimeoutException: Timeout waiting for response to message"``, when attempting to use the client/samples](#waittimeoutexception)
-* [I am having trouble running the samples, what can I do to debug?](#debugsamples)
 
 # General
+
+**Q:** <a name="debugsamples">I am having trouble running the samples, what can I do to debug them?</a>
+
+>**A:** Help me.
 
 **Q:** <a name="waittimeoutexception">I receive a timeout, ``"dxlclient.exceptions.WaitTimeoutException: Timeout waiting for response to message"``, when attempting to use the client/samples</a>
 
