@@ -50,7 +50,7 @@ object that was returned from invoking the search method. The results are iterat
 
 The output should appear similar to the following:
 
-```python
+```
 Results:
     192.168.130.152
     192.168.130.133
