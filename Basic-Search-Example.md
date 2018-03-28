@@ -31,9 +31,9 @@ with DxlClient(config) as client:
     # Loop and display the results
     if result_context.has_results:
         search_result = result_context.get_results(limit=10)
-        print "Results:"
+        print("Results:")
         for item in search_result["items"]:
-            print "    " + item["output"]['HostInfo|ip_address']
+            print("    " + item["output"]['HostInfo|ip_address'])
 ```
 
 Once a connection is established to the DXL fabric, a `MarClient` instance is created

@@ -48,9 +48,9 @@ with DxlClient(config) as client:
                                                   sort_by="Processes|name",
                                                   sort_direction=SortConstants.ASC)
             # Display items in the current page
-            print "Page: " + str((index/PAGE_SIZE)+1)
+            print("Page: " + str((index//PAGE_SIZE)+1))
             for item in results[ResultConstants.ITEMS]:
-                print "    " + item[ResultConstants.ITEM_OUTPUT]["Processes|name"]
+                print("    " + item[ResultConstants.ITEM_OUTPUT]["Processes|name"])
 ```
 
 Once a connection is established to the DXL fabric, a `MarClient` instance is created
